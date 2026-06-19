@@ -85,6 +85,10 @@ async function manejarEnvioFormulario(evento) {
   }
 }
 
+if (!formulario) {
+  console.error('No se encontro el formulario.');
+}
+
 formulario?.addEventListener('submit', manejarEnvioFormulario);
 btnRecargar?.addEventListener('click', cargarRegistros);
 btnLimpiar?.addEventListener('click', () => limpiarErrores(formulario));

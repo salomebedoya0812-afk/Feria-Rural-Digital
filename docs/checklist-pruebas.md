@@ -2,22 +2,23 @@
 
 Marca cada requisito despues de comprobarlo. Agrega la evidencia correspondiente.
 
-| Requisito | Cumple | Evidencia |
-|---|---|---|
-| El proyecto instala correctamente con `npm install` | [ ] Si / [ ] No | |
-| El proyecto ejecuta con `npm run start` | [ ] Si / [ ] No | |
-| La pagina abre en el navegador | [ ] Si / [ ] No | |
-| JSON Server funciona en `http://localhost:3001` | [ ] Si / [ ] No | |
-| La ruta `/registros` muestra datos | [ ] Si / [ ] No | |
-| El formulario evita campos vacios | [ ] Si / [ ] No | |
-| El correo se valida correctamente | [ ] Si / [ ] No | |
-| El telefono se valida correctamente | [ ] Si / [ ] No | |
-| El comentario exige una longitud minima | [ ] Si / [ ] No | |
-| Los datos se guardan en `db.json` | [ ] Si / [ ] No | |
-| La tabla se actualiza despues de guardar | [ ] Si / [ ] No | |
-| El grafico muestra datos actualizados | [ ] Si / [ ] No | |
-| La consola no muestra errores criticos | [ ] Si / [ ] No | |
-| El diseno se adapta a celular | [ ] Si / [ ] No | |
-| La documentacion tecnica esta completa | [ ] Si / [ ] No | |
-| La bitacora tiene minimo 5 pruebas | [ ] Si / [ ] No | |
-| El guion de exposicion esta preparado | [ ] Si / [ ] No | |
+| Requisito                                           | Cumple  |
+| --------------------------------------------------- | ------- |
+| El proyecto instala correctamente con `npm install` | [x] Sí  |
+| El proyecto ejecuta con `npm run start`             | [x] Sí  |
+| La página abre en el navegador                      | [x] Sí  |
+| JSON Server funciona en `http://localhost:3001`     | [x] Sí  |
+| La ruta `/registros` muestra datos                  | [x] Sí  |
+| El formulario evita campos vacíos                   | [x] Sí  |
+| El correo se valida correctamente                   | [x] Sí  |
+| El teléfono se valida correctamente                 | [x] Sí  |
+| El comentario exige una longitud mínima             | [x] Sí  |
+| Los datos se guardan en `db.json`                   | [x] Sí  |
+| La tabla se actualiza después de guardar            | [x] Sí  |
+| El gráfico muestra datos actualizados               | [x] Sí  |
+| La consola no muestra errores críticos              | [x] Sí  |
+| El diseño se adapta a celular                       | [x] Sí  |
+| La documentación técnica está completa              | [x] Sí |
+| La bitácora tiene mínimo 5 pruebas                  | [x] Sí |
+| El guion de exposición está preparado               | [x] Sí |
+

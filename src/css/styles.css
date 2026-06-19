@@ -28,7 +28,7 @@ body {
 .hero-section {
   background:
     linear-gradient(120deg, rgba(20, 92, 57, 0.95), rgba(31, 122, 77, 0.84)),
-    radial-gradient(circle at top right, rgba(255,255,255,0.3), transparent 35%);
+    radial-gradient(circle at top right, rgba(255, 255, 255, 0.3), transparent 35%);
 }
 
 .hero-card {
@@ -86,11 +86,33 @@ body {
    Si ves elementos muy pegados en celulares, ajusta espaciados,
    tamanos de texto o margenes en esta media query. */
 @media (max-width: 576px) {
+
   .display-5 {
     font-size: 2rem;
   }
 
   .hero-card {
     padding: 1.25rem;
+  }
+
+  .btn-lg {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+
+  .card-body {
+    padding: 1rem;
+  }
+
+  .table-responsive {
+    font-size: 0.9rem;
+  }
+
+  .navbar-brand {
+    font-size: 1rem;
+  }
+
+  .lead {
+    font-size: 1rem;
   }
 }
